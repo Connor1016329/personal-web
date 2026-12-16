@@ -141,9 +141,6 @@ export default function Home() {
                 Four years active duty in the United States Marine Corps (infantry, MOS 0311), where I held Team Leader, Squad Leader, and Company Administrative Coordinator roles. Built and maintained a readiness tracking system covering training, medical status, and accountability for approximately 400 Marines.
               </p>
               <p>From 2021 to 2025, CEO of Sherrell Corp, a 25+ year theatrical rigging company with roughly 20 employees and $200K-$500K in annual revenue. Managed accounting, payroll, HR, vendor negotiations, and project execution, including installations exceeding $175K and securing a $100K+ annual government contract.</p>
-              <p>
-                In December 2025, founded Terra Scout, an early-stage hardware and software startup focused on off-grid communication systems. Currently managing product development, vendor partnerships, and prototype testing.
-              </p>
             </div>
           </motion.div>
         </motion.div>
@@ -172,7 +169,6 @@ export default function Home() {
               { year: "2023-Present", text: "Utah Valley University Sandbox Program. Building early-stage startups." },
               { year: "2024", text: "CTO, Vizage. Set technical direction and architecture and led engineering delivery." },
               { year: "2025-2026", text: "Founded Zeva Corp. Bluetooth Low Energy mesh networking platform for live events." },
-              { year: "Dec 2025-Present", text: "Founded Terra Scout. Hardware and software startup focused on off-grid communication systems." },
               { year: "2026", text: "Senior Engineer, Ally Solutions. AI-automated insurance and benefits verification for independent medical practices." },
             ].map((item, idx, items) => (
               <div key={idx} className="relative pl-8 py-3 group" data-testid={`timeline-item-${idx}`}>
@@ -260,42 +256,8 @@ export default function Home() {
             </Card>
           </motion.div>
 
-          {/* Terra Scout */}
-          <motion.div variants={fadeUp} custom={3} className="mb-10">
-            <Card className="p-6" data-testid="card-experience-terrascout">
-              <div className="flex flex-col sm:flex-row sm:items-start sm:justify-between gap-2 mb-4">
-                <div>
-                  <h3 className="font-semibold text-foreground flex items-center gap-2 flex-wrap" data-testid="text-role-terrascout">
-                    Founder
-                    <Badge variant="secondary" className="text-xs">Current</Badge>
-                  </h3>
-                  <p className="text-sm text-accent font-medium">Terra Scout</p>
-                  <p className="text-xs text-muted-foreground mt-0.5">Early-stage hardware and software startup focused on off-grid real-time communication systems.</p>
-                </div>
-                <div className="flex items-center gap-2 text-xs text-muted-foreground flex-shrink-0 flex-wrap">
-                  <Calendar className="w-3 h-3" />
-                  <span>Dec 2025 - Present</span>
-                </div>
-              </div>
-
-              <ul className="space-y-1.5">
-                {[
-                  "Led product development, vendor negotiations, and prototype testing",
-                  "Coordinated engineering and manufacturing partnerships",
-                  "Built and tested 10 functional hardware units",
-                  "Negotiated development/manufacturing partnership with Education 2 Impact at minimal company cost",
-                ].map((item, i) => (
-                  <li key={i} className="flex items-start gap-2 text-sm text-muted-foreground leading-relaxed">
-                    <ChevronRight className="w-3.5 h-3.5 mt-0.5 text-accent flex-shrink-0" />
-                    <span>{item}</span>
-                  </li>
-                ))}
-              </ul>
-            </Card>
-          </motion.div>
-
           {/* Sherrell Corp */}
-          <motion.div variants={fadeUp} custom={4} className="mb-10">
+          <motion.div variants={fadeUp} custom={3} className="mb-10">
             <Card className="p-6" data-testid="card-experience-sherrell">
               <div className="flex flex-col sm:flex-row sm:items-start sm:justify-between gap-2 mb-4">
                 <div>
@@ -346,7 +308,7 @@ export default function Home() {
           </motion.div>
 
           {/* Vizage */}
-          <motion.div variants={fadeUp} custom={5} className="mb-10">
+          <motion.div variants={fadeUp} custom={4} className="mb-10">
             <Card className="p-6" data-testid="card-experience-vizage">
               <div className="flex flex-col sm:flex-row sm:items-start sm:justify-between gap-2 mb-4">
                 <div>
@@ -375,7 +337,7 @@ export default function Home() {
           </motion.div>
 
           {/* USMC */}
-          <motion.div variants={fadeUp} custom={6}>
+          <motion.div variants={fadeUp} custom={5}>
             <Card className="p-6" data-testid="card-experience-usmc">
               <div className="flex flex-col sm:flex-row sm:items-start sm:justify-between gap-2 mb-4">
                 <div>
@@ -542,11 +504,6 @@ export default function Home() {
                 icon: Shield,
                 title: "Insurance Restructuring",
                 detail: "Negotiated insurance restructuring that reduced annual costs by over $150K while expanding coverage.",
-              },
-              {
-                icon: Rocket,
-                title: "Terra Scout Hardware Prototypes",
-                detail: "Built and tested 10 functional hardware units for off-grid communication. Negotiated manufacturing partnership with Education 2 Impact at minimal cost.",
               },
               {
                 icon: Shield,
