@@ -102,7 +102,7 @@ export default function Home() {
                 custom={2}
                 className="mt-3 text-base text-white/65 max-w-lg leading-relaxed"
                 data-testid="text-headline"
-              >Four years active duty USMC infantry. CEO of Sherrell Corp an entertainment rigging company. Currently building a hardware / software startup. Background in managing teams, finances, vendors, and large-scale installations.</motion.p>
+              >Founder and operator with a software engineering background. Founded Zeva Corp, a Bluetooth mesh networking startup for live events. Former CEO of Sherrell Corp and four years active duty USMC infantry. Experience across product strategy, customer discovery, engineering, and leading teams.</motion.p>
               <motion.div variants={fadeUp} custom={3} className="mt-5 flex items-center gap-3 flex-wrap">
                 <Button variant="default" asChild data-testid="button-contact">
                   <a href="mailto:clneistadt@gmail.com">
@@ -135,9 +135,12 @@ export default function Home() {
           <motion.div variants={fadeUp} custom={1}>
             <div className="text-sm text-muted-foreground leading-relaxed space-y-3" data-testid="text-summary">
               <p>
+                Founded Zeva Corp in 2025, a startup building a Bluetooth Low Energy mesh platform that turns event attendees' smartphones into relay nodes for mobile ordering, wayfinding, promotions, and crowd intelligence. Owned product vision, strategy, and roadmap, ran customer discovery with venue and event operators, and worked directly with engineering on architecture and delivery. Earlier technical roles include CTO of Vizage and Senior Engineer at Ally Solutions.
+              </p>
+              <p>
                 Four years active duty in the United States Marine Corps (infantry, MOS 0311), where I held Team Leader, Squad Leader, and Company Administrative Coordinator roles. Built and maintained a readiness tracking system covering training, medical status, and accountability for approximately 400 Marines.
               </p>
-              <p>Since 2021, CEO of Sherrell Corp, a 25+ year theatrical rigging company with roughly 20 employees and $200K-$500K in annual revenue. Manage accounting, payroll, HR, vendor negotiations, and project execution, including installations exceeding $175K and securing a $100K+ annual government contract.</p>
+              <p>From 2021 to 2025, CEO of Sherrell Corp, a 25+ year theatrical rigging company with roughly 20 employees and $200K-$500K in annual revenue. Managed accounting, payroll, HR, vendor negotiations, and project execution, including installations exceeding $175K and securing a $100K+ annual government contract.</p>
               <p>
                 In December 2025, founded Terra Scout, an early-stage hardware and software startup focused on off-grid communication systems. Currently managing product development, vendor partnerships, and prototype testing.
               </p>
@@ -162,16 +165,19 @@ export default function Home() {
             {[
               { year: "2017", text: "Graduated high school one year early." },
               { year: "2017-2021", text: "United States Marine Corps, Active Duty Infantry (MOS 0311). Team Leader, Squad Leader, Company Administrative Coordinator." },
-              { year: "2021-Present", text: "Sherrell Corp (Las Vegas, NV). Progression: Lead Rigger to Assistant CEO to CEO (remote)." },
+              { year: "2021-2025", text: "Sherrell Corp (Las Vegas, NV). Progression: Lead Rigger to Assistant CEO to CEO and Fractional CEO (remote)." },
               { year: "2021-2022", text: "College of Southern Nevada. Computer Science coursework." },
               { year: "2022-2024", text: "Computer Science Tutor, Utah Valley University. Tutored students in basic and advanced C++." },
               { year: "2022-Present", text: "Utah Valley University. Transitioned from Computer Science to Business Strategy & Entrepreneurship." },
               { year: "2023-Present", text: "Utah Valley University Sandbox Program. Building early-stage startups." },
+              { year: "2024", text: "CTO, Vizage. Set technical direction and architecture and led engineering delivery." },
+              { year: "2025-2026", text: "Founded Zeva Corp. Bluetooth Low Energy mesh networking platform for live events." },
               { year: "Dec 2025-Present", text: "Founded Terra Scout. Hardware and software startup focused on off-grid communication systems." },
-            ].map((item, idx) => (
+              { year: "2026", text: "Senior Engineer, Ally Solutions. AI-automated insurance and benefits verification for independent medical practices." },
+            ].map((item, idx, items) => (
               <div key={idx} className="relative pl-8 py-3 group" data-testid={`timeline-item-${idx}`}>
                 <div className="absolute left-0 top-[18px] w-2.5 h-2.5 rounded-full border-2 border-accent bg-background z-10" />
-                {idx < 7 && <div className="absolute left-[4px] top-[28px] bottom-0 w-0.5 bg-border" />}
+                {idx < items.length - 1 && <div className="absolute left-[4px] top-[28px] bottom-0 w-0.5 bg-border" />}
                 <div className="flex flex-col sm:flex-row sm:items-start gap-1 sm:gap-4">
                   <span className="text-xs font-mono text-accent font-medium flex-shrink-0 w-28" data-testid={`timeline-year-${idx}`}>{item.year}</span>
                   <span className="text-sm text-muted-foreground leading-relaxed">{item.text}</span>
@@ -182,7 +188,7 @@ export default function Home() {
         </motion.div>
       </section>
       <Separator className="max-w-4xl mx-auto" />
-      {/* Operations & Leadership Experience */}
+      {/* Product, Technical & Leadership Experience */}
       <section id="experience" className="max-w-4xl mx-auto px-6 py-14 md:py-18" data-testid="section-experience">
         <motion.div
           initial="hidden"
@@ -191,21 +197,115 @@ export default function Home() {
           variants={stagger}
         >
           <motion.div variants={fadeUp} custom={0}>
-            <SectionLabel title="Operations & Leadership Experience" />
+            <SectionLabel title="Product, Technical & Leadership Experience" />
+          </motion.div>
+
+          {/* Zeva Corp */}
+          <motion.div variants={fadeUp} custom={1} className="mb-10">
+            <Card className="p-6" data-testid="card-experience-zeva">
+              <div className="flex flex-col sm:flex-row sm:items-start sm:justify-between gap-2 mb-4">
+                <div>
+                  <h3 className="font-semibold text-foreground" data-testid="text-role-zeva">CEO and Founder</h3>
+                  <p className="text-sm text-accent font-medium">Zeva Corp</p>
+                  <p className="text-xs text-muted-foreground mt-0.5">Bluetooth Low Energy mesh networking platform that turns event attendees' smartphones into relay nodes for mobile ordering, wayfinding, promotions, and crowd intelligence at live events.</p>
+                </div>
+                <div className="flex items-center gap-2 text-xs text-muted-foreground flex-shrink-0 flex-wrap">
+                  <Calendar className="w-3 h-3" />
+                  <span>Aug 2025 - Dec 2026</span>
+                </div>
+              </div>
+
+              <ul className="space-y-1.5">
+                {[
+                  "Owned product vision, strategy, and roadmap",
+                  "Ran customer discovery with venue and event operators and turned findings into product priorities",
+                  "Worked directly with engineering on architecture and delivery",
+                  "Led fundraising, go-to-market, and the team",
+                ].map((item, i) => (
+                  <li key={i} className="flex items-start gap-2 text-sm text-muted-foreground leading-relaxed">
+                    <ChevronRight className="w-3.5 h-3.5 mt-0.5 text-accent flex-shrink-0" />
+                    <span>{item}</span>
+                  </li>
+                ))}
+              </ul>
+            </Card>
+          </motion.div>
+
+          {/* Ally Solutions */}
+          <motion.div variants={fadeUp} custom={2} className="mb-10">
+            <Card className="p-6" data-testid="card-experience-ally">
+              <div className="flex flex-col sm:flex-row sm:items-start sm:justify-between gap-2 mb-4">
+                <div>
+                  <h3 className="font-semibold text-foreground" data-testid="text-role-ally">Senior Engineer</h3>
+                  <p className="text-sm text-accent font-medium">Ally Solutions</p>
+                  <p className="text-xs text-muted-foreground mt-0.5">Startup using AI to automate insurance and benefits verification for independent medical practices.</p>
+                </div>
+                <div className="flex items-center gap-2 text-xs text-muted-foreground flex-shrink-0 flex-wrap">
+                  <Calendar className="w-3 h-3" />
+                  <span>Oct 2026 - Nov 2026</span>
+                </div>
+              </div>
+
+              <ul className="space-y-1.5">
+                {[
+                  "Built software for AI-automated insurance and benefits verification",
+                  "Helped define the ideal customer profile and supported prospecting, connecting customer needs to the product",
+                ].map((item, i) => (
+                  <li key={i} className="flex items-start gap-2 text-sm text-muted-foreground leading-relaxed">
+                    <ChevronRight className="w-3.5 h-3.5 mt-0.5 text-accent flex-shrink-0" />
+                    <span>{item}</span>
+                  </li>
+                ))}
+              </ul>
+            </Card>
+          </motion.div>
+
+          {/* Terra Scout */}
+          <motion.div variants={fadeUp} custom={3} className="mb-10">
+            <Card className="p-6" data-testid="card-experience-terrascout">
+              <div className="flex flex-col sm:flex-row sm:items-start sm:justify-between gap-2 mb-4">
+                <div>
+                  <h3 className="font-semibold text-foreground flex items-center gap-2 flex-wrap" data-testid="text-role-terrascout">
+                    Founder
+                    <Badge variant="secondary" className="text-xs">Current</Badge>
+                  </h3>
+                  <p className="text-sm text-accent font-medium">Terra Scout</p>
+                  <p className="text-xs text-muted-foreground mt-0.5">Early-stage hardware and software startup focused on off-grid real-time communication systems.</p>
+                </div>
+                <div className="flex items-center gap-2 text-xs text-muted-foreground flex-shrink-0 flex-wrap">
+                  <Calendar className="w-3 h-3" />
+                  <span>Dec 2025 - Present</span>
+                </div>
+              </div>
+
+              <ul className="space-y-1.5">
+                {[
+                  "Led product development, vendor negotiations, and prototype testing",
+                  "Coordinated engineering and manufacturing partnerships",
+                  "Built and tested 10 functional hardware units",
+                  "Negotiated development/manufacturing partnership with Education 2 Impact at minimal company cost",
+                ].map((item, i) => (
+                  <li key={i} className="flex items-start gap-2 text-sm text-muted-foreground leading-relaxed">
+                    <ChevronRight className="w-3.5 h-3.5 mt-0.5 text-accent flex-shrink-0" />
+                    <span>{item}</span>
+                  </li>
+                ))}
+              </ul>
+            </Card>
           </motion.div>
 
           {/* Sherrell Corp */}
-          <motion.div variants={fadeUp} custom={1} className="mb-10">
+          <motion.div variants={fadeUp} custom={4} className="mb-10">
             <Card className="p-6" data-testid="card-experience-sherrell">
               <div className="flex flex-col sm:flex-row sm:items-start sm:justify-between gap-2 mb-4">
                 <div>
-                  <h3 className="font-semibold text-foreground" data-testid="text-role-sherrell">CEO</h3>
+                  <h3 className="font-semibold text-foreground" data-testid="text-role-sherrell">CEO / Fractional CEO</h3>
                   <p className="text-sm text-accent font-medium">Sherrell Corp</p>
                   <p className="text-xs text-muted-foreground mt-0.5">25+ year company specializing in theatrical rigging and installation. ~20 employees, $200K-$500K annual revenue.</p>
                 </div>
                 <div className="flex items-center gap-2 text-xs text-muted-foreground flex-shrink-0 flex-wrap">
                   <Calendar className="w-3 h-3" />
-                  <span>2021 - Present</span>
+                  <span>2021 - 2025</span>
                   <span>|</span>
                   <MapPin className="w-3 h-3" />
                   <span>Las Vegas, NV (Remote)</span>
@@ -245,8 +345,37 @@ export default function Home() {
             </Card>
           </motion.div>
 
+          {/* Vizage */}
+          <motion.div variants={fadeUp} custom={5} className="mb-10">
+            <Card className="p-6" data-testid="card-experience-vizage">
+              <div className="flex flex-col sm:flex-row sm:items-start sm:justify-between gap-2 mb-4">
+                <div>
+                  <h3 className="font-semibold text-foreground" data-testid="text-role-vizage">Chief Technology Officer</h3>
+                  <p className="text-sm text-accent font-medium">Vizage</p>
+                  <p className="text-xs text-muted-foreground mt-0.5">Early-stage startup.</p>
+                </div>
+                <div className="flex items-center gap-2 text-xs text-muted-foreground flex-shrink-0 flex-wrap">
+                  <Calendar className="w-3 h-3" />
+                  <span>Jan 2024 - Dec 2024</span>
+                </div>
+              </div>
+
+              <ul className="space-y-1.5">
+                {[
+                  "Set technical direction and made the core architecture decisions",
+                  "Led engineering delivery and turned business goals into a build plan the team could ship",
+                ].map((item, i) => (
+                  <li key={i} className="flex items-start gap-2 text-sm text-muted-foreground leading-relaxed">
+                    <ChevronRight className="w-3.5 h-3.5 mt-0.5 text-accent flex-shrink-0" />
+                    <span>{item}</span>
+                  </li>
+                ))}
+              </ul>
+            </Card>
+          </motion.div>
+
           {/* USMC */}
-          <motion.div variants={fadeUp} custom={2} className="mb-10">
+          <motion.div variants={fadeUp} custom={6}>
             <Card className="p-6" data-testid="card-experience-usmc">
               <div className="flex flex-col sm:flex-row sm:items-start sm:justify-between gap-2 mb-4">
                 <div>
@@ -274,40 +403,6 @@ export default function Home() {
               </ul>
             </Card>
           </motion.div>
-
-          {/* Terra Scout */}
-          <motion.div variants={fadeUp} custom={3}>
-            <Card className="p-6" data-testid="card-experience-terrascout">
-              <div className="flex flex-col sm:flex-row sm:items-start sm:justify-between gap-2 mb-4">
-                <div>
-                  <h3 className="font-semibold text-foreground flex items-center gap-2 flex-wrap" data-testid="text-role-terrascout">
-                    Founder
-                    <Badge variant="secondary" className="text-xs">Current</Badge>
-                  </h3>
-                  <p className="text-sm text-accent font-medium">Terra Scout</p>
-                  <p className="text-xs text-muted-foreground mt-0.5">Early-stage hardware and software startup focused on off-grid real-time communication systems.</p>
-                </div>
-                <div className="flex items-center gap-2 text-xs text-muted-foreground flex-shrink-0 flex-wrap">
-                  <Calendar className="w-3 h-3" />
-                  <span>Dec 2025 - Present</span>
-                </div>
-              </div>
-
-              <ul className="space-y-1.5">
-                {[
-                  "Led product development, vendor negotiations, and prototype testing",
-                  "Coordinated engineering and manufacturing partnerships",
-                  "Built and tested 10 functional hardware units",
-                  "Negotiated development/manufacturing partnership with Education 2 Impact at minimal company cost",
-                ].map((item, i) => (
-                  <li key={i} className="flex items-start gap-2 text-sm text-muted-foreground leading-relaxed">
-                    <ChevronRight className="w-3.5 h-3.5 mt-0.5 text-accent flex-shrink-0" />
-                    <span>{item}</span>
-                  </li>
-                ))}
-              </ul>
-            </Card>
-          </motion.div>
         </motion.div>
       </section>
       <Separator className="max-w-4xl mx-auto" />
@@ -324,6 +419,18 @@ export default function Home() {
           </motion.div>
 
           <motion.div variants={fadeUp} custom={1} className="grid grid-cols-1 md:grid-cols-2 gap-5">
+            <Card className="p-5 md:col-span-2" data-testid="card-skills-product">
+              <div className="flex items-center gap-3 mb-3 flex-wrap">
+                <Rocket className="w-4 h-4 text-accent" />
+                <h3 className="text-sm font-semibold text-foreground">Product</h3>
+              </div>
+              <div className="flex flex-wrap gap-1.5">
+                {["Product Strategy", "Roadmapping", "Customer Discovery", "Prioritization", "Go-to-Market", "Fundraising"].map((s) => (
+                  <Badge key={s} variant="secondary" className="text-xs font-medium">{s}</Badge>
+                ))}
+              </div>
+            </Card>
+
             <Card className="p-5" data-testid="card-skills-ops">
               <div className="flex items-center gap-3 mb-3 flex-wrap">
                 <Briefcase className="w-4 h-4 text-accent" />
@@ -342,7 +449,7 @@ export default function Home() {
                 <h3 className="text-sm font-semibold text-foreground">Technical</h3>
               </div>
               <div className="flex flex-wrap gap-1.5">
-                {["TypeScript", "React / React Native", "Next.js", "Node.js", "C++", "GitHub Workflows", "Hardware Prototyping", "Custom Automation Tools"].map((s) => (
+                {["TypeScript", "React / React Native", "Next.js", "Node.js", "C++", "Bluetooth Mesh Networking", "GitHub Workflows", "Hardware Prototyping", "Custom Automation Tools"].map((s) => (
                   <Badge key={s} variant="secondary" className="text-xs font-medium">{s}</Badge>
                 ))}
               </div>
@@ -406,6 +513,11 @@ export default function Home() {
 
           <motion.div variants={fadeUp} custom={1} className="space-y-4">
             {[
+              {
+                icon: Rocket,
+                title: "Zeva Bluetooth Mesh Platform",
+                detail: "Founded and led the product: a Bluetooth Low Energy mesh network that turns attendees' smartphones into relay nodes for mobile ordering, wayfinding, promotions, and crowd intelligence at live events.",
+              },
               {
                 icon: HardHat,
                 title: "Mandalay Bay Casino Installation",
@@ -554,7 +666,7 @@ export default function Home() {
             <div>
               <h3 className="font-semibold text-foreground">Connor Lee Neistadt</h3>
               <p className="text-xs text-muted-foreground mt-1">
-                Available for operations, business leadership, and startup roles.
+                Available for product management, technical leadership, and startup roles.
               </p>
             </div>
             <div className="flex items-center gap-3 flex-wrap">
