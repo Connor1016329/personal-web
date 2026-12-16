@@ -164,7 +164,7 @@ export default function Home() {
               { year: "2017-2021", text: "United States Marine Corps, Active Duty Infantry (MOS 0311). Team Leader, Squad Leader, Company Administrative Coordinator." },
               { year: "2021-2025", text: "Sherrell Corp (Las Vegas, NV). Progression: Lead Rigger to Assistant CEO to CEO and Fractional CEO (remote)." },
               { year: "2021-2022", text: "College of Southern Nevada. Computer Science coursework." },
-              { year: "2022-2024", text: "Computer Science Tutor, Utah Valley University. Tutored students in basic and advanced C++." },
+              { year: "2022-2024", text: "Computer Science Tutor, College of Southern Nevada (Las Vegas, NV). Tutored students in basic and advanced C++." },
               { year: "2022-Present", text: "Utah Valley University. Transitioned from Computer Science to Business Strategy & Entrepreneurship." },
               { year: "2023-Present", text: "Utah Valley University Sandbox Program. Building early-stage startups." },
               { year: "2024", text: "CTO, Vizage (Provo, UT). Set technical direction and architecture and led engineering delivery." },
