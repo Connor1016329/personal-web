@@ -167,7 +167,7 @@ export default function Home() {
               { year: "2022-2024", text: "Computer Science Tutor, Utah Valley University. Tutored students in basic and advanced C++." },
               { year: "2022-Present", text: "Utah Valley University. Transitioned from Computer Science to Business Strategy & Entrepreneurship." },
               { year: "2023-Present", text: "Utah Valley University Sandbox Program. Building early-stage startups." },
-              { year: "2024", text: "CTO, Vizage. Set technical direction and architecture and led engineering delivery." },
+              { year: "2024", text: "CTO, Vizage (Provo, UT). Set technical direction and architecture and led engineering delivery." },
               { year: "2025-2026", text: "Founded Zeva Corp. Bluetooth Low Energy mesh networking platform for live events." },
               { year: "2026", text: "Senior Engineer, Ally Solutions. AI-automated insurance and benefits verification for independent medical practices." },
             ].map((item, idx, items) => (
@@ -319,6 +319,9 @@ export default function Home() {
                 <div className="flex items-center gap-2 text-xs text-muted-foreground flex-shrink-0 flex-wrap">
                   <Calendar className="w-3 h-3" />
                   <span>Jan 2024 - Dec 2024</span>
+                  <span>|</span>
+                  <MapPin className="w-3 h-3" />
+                  <span>Provo, UT</span>
                 </div>
               </div>
 
